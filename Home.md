@@ -1,4 +1,6 @@
-Welcome to the phonecat wiki!
+Bien venido al wiki de Phone Catalog
+
+[[Repositorios]]
 
 [[Comandos git]]
 
